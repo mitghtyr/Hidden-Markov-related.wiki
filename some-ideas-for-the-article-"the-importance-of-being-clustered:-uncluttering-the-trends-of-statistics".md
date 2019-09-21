@@ -1,5 +1,7 @@
 2019.09.21 Saturday
 
+***I fail to show these Latex equations, maybe I will tried next time.***
+
 The article is "The importance of Being Clustered: Uncluttering the Trends of Statistics from 1970 to 2015." And the authors are Anderlucci, Montanari and Viroli.
 
 The official url for the article is [article](https://projecteuclid.org/euclid.ss/1563501642)
@@ -32,7 +34,7 @@ Transform from density based estimation to distance-based clustering models, and
 
 It is defined as follows:
 
-![](http://latex.codecogs.com/gif.latex?\d(x,y)=1- \\frac{\\sum_{h=1}^{p}x_hy_h}{\\sqrt{\\sum_{h=1}^{p}x_h^2}\\sqrt{\sum_{h=1}^{p}y_h^2}}
+![](http://latex.codecogs.com/gif.latex?\d(x,y)=1-\\frac{\\sum_{h=1}^{p}x_hy_h}{\\sqrt{\\sum_{h=1}^{p}x_h^2}\\sqrt{\sum_{h=1}^{p}y_h^2}}
 
 
 where $x_h,y_h$ denotes the frequency of word h in article x and y.
