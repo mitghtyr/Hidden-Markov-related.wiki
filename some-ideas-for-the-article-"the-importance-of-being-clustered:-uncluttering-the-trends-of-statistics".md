@@ -1,6 +1,6 @@
 2019.09.21 Saturday
 
-***I fail to show these Latex equations, maybe I will tried next time.***
+***I fail to show these Latex equations, maybe I will try next time.***
 
 The article is "The importance of Being Clustered: Uncluttering the Trends of Statistics from 1970 to 2015." And the authors are Anderlucci, Montanari and Viroli.
 
@@ -43,7 +43,7 @@ where $x_h,y_h$ denotes the frequency of word h in article x and y.
 
 ###Shannon's entropy
 
-![](http://latex.codecogs.com/gif.latex?\H_{h}=-\\sum_{j=1}^{n} \\frac{f_{j h} log f_{j h}}{log n}, \\quad 0 \\leq H_{h} \\leq 1, \\quad h=1, \\ldots, p
+![](http://latex.codecogs.com/gif.latex?\H_{h}=-\\sum_{j=1}^{n}\\frac{f_{j h} log f_{j h}}{log n},\\quad 0 \\leq H_{h}\\leq 1,\\quad h=1,\\ldots, p
 
 
 it is used to illustrate rareness of word in all articles and if it is close to zero then it is very rare(the cutoff line in the article is 0.4).
@@ -75,7 +75,7 @@ define the probability density function for the ducument y:
 
 ![](http://latex.codecogs.com/gif.latex?\f(y;\\xi,\\lamda)=\\phi(\\lamda)e^{-\\lamdad(y,\\xi)}
 
-where the  ![](http://latex.codecogs.com/gif.latex?\\lamda \\geq 0
+where the  ![](http://latex.codecogs.com/gif.latex?\\lamda \geq 0
 
 is the precision parameter, and ![](http://latex.codecogs.com/gif.latex?\\phi(\\lamda)
 
@@ -87,7 +87,7 @@ it follows the modified Bessel function of the first kind and order p/2-1. And t
 
 define the inconsistant rate as 
 
-![](http://latex.codecogs.com/gif.latex?\\alpha=Pr(z_i \\neq 1|y,d_i)
+![](http://latex.codecogs.com/gif.latex?\\alpha=Pr(z_i\\neq 1|y,d_i)
 
 which means the probability of not allocating the component to which it has minimum distance.
 
