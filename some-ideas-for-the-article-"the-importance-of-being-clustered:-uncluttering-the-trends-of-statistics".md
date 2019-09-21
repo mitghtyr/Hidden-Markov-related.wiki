@@ -19,7 +19,7 @@ Data declaration: the information in *titles* and *abstracts*, use the original 
 
 ### Inverse document frequency:
 
-![](http://latex.codecogs.com/gif.latex?\IDF(term)=log(\frac{n_total}{n_term_included})
+![](http://latex.codecogs.com/gif.latex?\IDF(term)=log(\\frac{n_{total}}{n_{term_included}})
 
 
 In order to add more importance to those words appear in the article but are rare.
@@ -32,7 +32,7 @@ Transform from density based estimation to distance-based clustering models, and
 
 It is defined as follows:
 
-![](http://latex.codecogs.com/gif.latex?\d(x,y)=1- \frac{\sum_{h=1}^{p}x_hy_h}{\sqrt{\sum_{h=1}^{p}x_h^2}\sqrt{\sum_{h=1}^{p}y_h^2}}
+![](http://latex.codecogs.com/gif.latex?\d(x,y)=1- \\frac{\\sum_{h=1}^{p}x_hy_h}{\\sqrt{\\sum_{h=1}^{p}x_h^2}\\sqrt{\sum_{h=1}^{p}y_h^2}}
 
 
 where $x_h,y_h$ denotes the frequency of word h in article x and y.
@@ -41,7 +41,7 @@ where $x_h,y_h$ denotes the frequency of word h in article x and y.
 
 ###Shannon's entropy
 
-![](http://latex.codecogs.com/gif.latex?\H_{h}=-\sum_{j=1}^{n} \frac{f_{j h} \log f_{j h}}{\log n}, \quad 0 \leq H_{h} \leq 1, \quad h=1, \ldots, p
+![](http://latex.codecogs.com/gif.latex?\H_{h}=-\\sum_{j=1}^{n} \\frac{f_{j h} log f_{j h}}{log n}, \\quad 0 \\leq H_{h} \\leq 1, \\quad h=1, \\ldots, p
 
 
 it is used to illustrate rareness of word in all articles and if it is close to zero then it is very rare(the cutoff line in the article is 0.4).
@@ -50,7 +50,7 @@ it is used to illustrate rareness of word in all articles and if it is close to 
  
 ###cohesion index
 
-![](http://latex.codecogs.com/gif.latex?\C_i=\sqrt{1-(\overline{d_i})^2}
+![](http://latex.codecogs.com/gif.latex?\C_i=\\sqrt{1-(\\overline{d_i})^2}
 
 
 
@@ -71,11 +71,11 @@ R: RefManageR;textmatrix in library lsa;
 
 define the probability density function for the ducument y:
 
-![](http://latex.codecogs.com/gif.latex?\f(y;\xi,\lamda)=\phi(\lamda)e^{-\lamdad(y,\xi)}
+![](http://latex.codecogs.com/gif.latex?\f(y;\\xi,\\lamda)=\\phi(\\lamda)e^{-\\lamdad(y,\\xi)}
 
-where the  ![](http://latex.codecogs.com/gif.latex?\\lamda \geq 0
+where the  ![](http://latex.codecogs.com/gif.latex?\\lamda \\geq 0
 
-is the precision parameter, and ![](http://latex.codecogs.com/gif.latex?\\phi(\lamda)
+is the precision parameter, and ![](http://latex.codecogs.com/gif.latex?\\phi(\\lamda)
 
 makes the f functon is a proper density function;
 
@@ -85,13 +85,13 @@ it follows the modified Bessel function of the first kind and order p/2-1. And t
 
 define the inconsistant rate as 
 
-![](http://latex.codecogs.com/gif.latex?\\alpha=Pr(z_i \neq 1|y,d_i)
+![](http://latex.codecogs.com/gif.latex?\\alpha=Pr(z_i \\neq 1|y,d_i)
 
 which means the probability of not allocating the component to which it has minimum distance.
 
 Then the relation between $\lamda and \alpha$ can be expressed as 
 
-![](http://latex.codecogs.com/gif.latex?\\alpha=\frac{\sum_{i=1}^{k}\pi_ie^{-\lamda(d_i-dj)}-\pi_j}{\sum_{i=1}^{k}\pi_ie^{-\lamda(d_i-dj)}}
+![](http://latex.codecogs.com/gif.latex?\\alpha=\\frac{\\sum_{i=1}^{k}\\pi_ie^{-\\lamda(d_i-dj)}-\\pi_j}{\\sum_{i=1}^{k}\\pi_ie^{-\\lamda(d_i-dj)}}
 
 
 where j is the nearest class for document y, then they set the K=25 and allocate these K classes with initiate probabilities $\pi_i$.
@@ -104,14 +104,16 @@ Therefore, we can calculate $\lamda$ given $alpha$ in the EM step.
 
 Calculate the log likelihood function :
 
-![](http://latex.codecogs.com/gif.latex?\l_c(\xi,\pi;y,z)=\sum_{j=1}^{n}\sum_{i=1}^{K}z_{ij}(log(\pi_i+log\phi(\lamda)-\lamda d(y_j,\xi_i)))
+![](http://latex.codecogs.com/gif.latex?\l_c(\\xi,\\pi;y,z)=\\sum_{j=1}^{n}\\sum_{i=1}^{K}z_{ij}(log(\\pi_i+log\\phi(\\lamda)-\\lamda d(y_j,\\xi_i)))
 
 
 where 
 
-![](http://latex.codecogs.com/gif.latex?\z_{ij}=\frac{\pi_ie^{-\lamda d(y_j,\xi_i)}}{\sum_{i=1}^{K}\pi_ie^{-\lamda d(y_j,\xi_i)}}
+![](http://latex.codecogs.com/gif.latex?\z_{ij}=\\frac{\\pi_ie^{-\\lamda d(y_j,\\xi_i)}}{\\sum_{i=1}^{K}\\pi_ie^{-\\lamda d(y_j,\\xi_i)}}
 
-then begin the EM algorithm and renew $z_{ji},\lamda,\xi_i,\pi_i$.
+then begin the EM algorithm and renew 
+
+![](http://latex.codecogs.com/gif.latex?\z_{ji},\\lamda,\\xi_i,\\pi_i.
 
 #results
 
@@ -128,7 +130,7 @@ Set at time t, the classification result is $c_t$, and all these n articles are 
 
 Furtherly, set 
 
-![](http://latex.codecogs.com/gif.latex?\f_{uv}=\frac{n_{uv}}{\sum_{v=1}^{k_{t+1}}}
+![](http://latex.codecogs.com/gif.latex?\f_{uv}=\\frac{n_{uv}}{\\sum_{v=1}^{k_{t+1}}}
 
  to be the migaration from u to v. 
 
