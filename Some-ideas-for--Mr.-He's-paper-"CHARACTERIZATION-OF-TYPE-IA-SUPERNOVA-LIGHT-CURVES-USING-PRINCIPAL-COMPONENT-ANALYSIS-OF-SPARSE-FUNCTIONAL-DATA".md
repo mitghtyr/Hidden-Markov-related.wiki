@@ -9,7 +9,7 @@ This paper mainly used `functional principal component analysis`,
 
 which looks like follows:
 
-![functional PCA](https://user-images.githubusercontent.com/46819870/66251958-bb923300-e788-11e9-8492-81fe09be48f3.JPG)
+![functional PCA](https://user-images.githubusercontent.com/46819870/66252799-5e9b7a80-e792-11e9-9e4d-c26e344ab7dd.JPG)
 
 and \phi_k are fixed principle component functions, \beta_k seem to be eigen composition values, and in this paper, by explained proportion, choose K=4 in the end. But actually, what are \phi_k?  They are orthonormal under integral. They are estimated by denoted as a matrix ,and estimate them, here I have a question:
 
