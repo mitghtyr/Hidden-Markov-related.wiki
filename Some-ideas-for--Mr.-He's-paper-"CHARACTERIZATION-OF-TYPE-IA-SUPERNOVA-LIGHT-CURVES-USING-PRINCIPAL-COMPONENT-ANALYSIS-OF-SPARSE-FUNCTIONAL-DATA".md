@@ -4,7 +4,8 @@
 
 the article can be reached by the url:
  
-![heshiyuan analysis of functional data](https://iopscience.iop.org/article/10.3847/1538-4357/aab0a8)
+[heshiyuan analysis of functional data](https://iopscience.iop.org/article/10.3847/1538-4357/aab0a8)
+
 
 ## Dataset
  This paper used a dataset names SNIa light curves, and it is from some database published before 2012, it may be about  astrophysics, and it's about light's property?
@@ -40,7 +41,7 @@ Functional PCA? Maybe I should dive into it, what's the difference between PCA a
 
 Let's have a look at the wikipedia....
 
-![FPCA](https://en.wikipedia.org/wiki/Functional_principal_component_analysis)
+[FPCA](https://en.wikipedia.org/wiki/Functional_principal_component_analysis)
 
 
 `eigenfunction` seems to be the extension of `eigenvetors`, they are the base of Hibert space, and any function in H can be linear composition of these eigenfunctions.
