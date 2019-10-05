@@ -1,4 +1,10 @@
+2019.10.05 
+
 # basic outline
+
+the article can be reached by the url:
+ 
+![heshiyuan analysis of functional data](https://iopscience.iop.org/article/10.3847/1538-4357/aab0a8)
 
 ## Dataset
  This paper used a dataset names SNIa light curves, and it is from some database published before 2012, it may be about  astrophysics, and it's about light's property?
@@ -9,7 +15,6 @@ This paper mainly used `functional principal component analysis`,
 
 which looks like follows:
 
-![functional PCA](https://user-images.githubusercontent.com/46819870/66252799-5e9b7a80-e792-11e9-9e4d-c26e344ab7dd.JPG)
 
 and \phi_k are fixed principle component functions, \beta_k seem to be eigen composition values, and in this paper, by explained proportion, choose K=4 in the end. But actually, what are \phi_k?  They are orthonormal under integral. They are estimated by denoted as a matrix ,and estimate them, here I have a question:
 
