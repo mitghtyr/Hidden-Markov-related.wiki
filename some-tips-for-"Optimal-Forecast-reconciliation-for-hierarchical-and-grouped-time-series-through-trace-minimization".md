@@ -1,9 +1,9 @@
-#Paper source 
+# Paper source 
  Firstly the paper is available from the following url:
 
 [Paper](https://robjhyndman.com/publications/mint/)
 
-#Main ideas of the paper
+# Main ideas of the paper
 
 This paper aims to deal with hierarchy and grouped time series data with reconciliation conditions. For example, the paper use the Australis travel data, and it has 7 states, 27 zones and 76 regions, so the travel data over different regions must equal that over zones, furtherly equal that over states, and over the whole country.
 
@@ -32,7 +32,7 @@ The paper also prove that the forecast based on MinT is at least no worse than b
 
 there are several vays to estimate `Wh`, and under different cases, the model will be OLS or WLS and so on. If Wh=KhW^1 then it is MinT in-sample modle,  and if Wh=KhW^1,D, it is MinT shrink model. 
 
-#simulation
+# Simulation
 
 The article gives some cases for simulation :
 
@@ -43,14 +43,14 @@ The article gives some cases for simulation :
 * seasonal component
 
 Under all simulation, the paper compare the RMSE of forecasts from all these methods: bottom-upper,OLS, WLS,MinT-insample,MinT-Shrink, and the base. Finally, it turns out that MinT performs satisfyingly well.
-#real data set 
+# Real data set 
 And finally the real data set: Austrilia travel data with geograpy hierachy and travel reasons: holiday,visiting friends and family bussiness and other.
 
 The data is both hierarchy and grouped, it also exhibits seasonal pattern, and have spacial correlation in geography series. However the sample  variance matrix is not positively definite due to the poor number in each time series, so it used the MinT-Shrink rather than Mint-insample here.
 
 Finally it gives forecast for the future travel information for each series, including the upper series and the bottom series.
 
-#tools in R
+# Tools in R
 
 mainly `forecast` and `hts`
 
