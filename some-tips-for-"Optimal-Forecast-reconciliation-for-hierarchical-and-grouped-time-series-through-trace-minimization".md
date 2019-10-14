@@ -36,7 +36,7 @@ there are several vays to estimate `Wh`, and under different cases, the model wi
 
 The article gives some cases for simulation :
 
-*correlation structrue between series;
+* correlation structrue between series;
 
 * large hierarchy and grouped
 
