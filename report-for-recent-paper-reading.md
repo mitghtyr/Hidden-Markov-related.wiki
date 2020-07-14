@@ -31,6 +31,48 @@ Bagging, boosting, Multidimensional scaling
 
 Famous paper in RF field, but what a pity that this article is written in a style far beyond my understanding......
 
+
+## Coding part:
+
+Some notes for the source code of `RandomForestClassifier` or `RandomForestRegressor` :[soucecode](https://github.com/scikit-learn/scikit-learn/blob/fd237278e/sklearn/ensemble/_forest.py#L883)
+
+```{python}
+__all__ = ["RandomForestClassifier",
+           "RandomForestRegressor",
+           "ExtraTreesClassifier",
+           "ExtraTreesRegressor",
+           "RandomTreesEmbedding"]
+def _parallel_build_trees(tree, forest, X, y, sample_weight, tree_idx, n_trees,
+                          verbose=0, class_weight=None,
+                          n_samples_bootstrap=None):
+    return tree
+class BaseForest(MultiOutputMixin, BaseEnsemble, metaclass=ABCMeta):
+class ForestClassifier(ClassifierMixin, BaseForest, metaclass=ABCMeta):
+class ForestRegressor(RegressorMixin, BaseForest, metaclass=ABCMeta):
+class RandomForestClassifier(ForestClassifier):
+    """
+ Examples
+    --------
+    >>> from sklearn.ensemble import RandomForestClassifier
+    >>> from sklearn.datasets import make_classification
+    >>> X, y = make_classification(n_samples=1000, n_features=4,
+    ...                            n_informative=2, n_redundant=0,
+    ...                            random_state=0, shuffle=False)
+    >>> clf = RandomForestClassifier(max_depth=2, random_state=0)
+    >>> clf.fit(X, y)
+    RandomForestClassifier(...)
+    >>> print(clf.predict([[0, 0, 0, 0]]))
+    [1]
+    """
+class RandomForestRegressor(ForestRegressor):
+class ExtraTreesClassifier(ForestClassifier):
+class ExtraTreesRegressor(ForestRegressor):
+class RandomTreesEmbedding(BaseForest):
+# fit to high dimensional space[embedding]
+
+
+```
+
 # 2. SVM
 
 ## (1) A tutorial on support Vector Machine for Pattern Recognition, Christopher J.C. Burges
